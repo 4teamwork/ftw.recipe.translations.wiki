@@ -15,7 +15,7 @@ The application needs to be created in the [Google API Developers Console](https
 
 ![screenshot2](https://f.cloud.github.com/assets/7469/2001575/593333fe-85b8-11e3-9565-49472bde0f7f.png)
 
-3. Define a `Product Name` in the `Consent screen`:
+3. Select your E-Mail and define a `Product Name` in the `Consent screen`:
 
 ![screenshot3](https://f.cloud.github.com/assets/7469/2001585/e81e27cc-85b8-11e3-8e8c-ba17b2039771.png)
 
